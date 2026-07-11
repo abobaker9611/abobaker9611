@@ -52,12 +52,5 @@ A streaming fraud detection pipeline built with Kafka, Spark Structured Streamin
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abobaker9611&show_icons=true&theme=dark" alt="Abobaker's GitHub stats" />
-</p>
-
----
 
 <p align="center"><i>Open to Data Engineer opportunities — let's connect!</i></p>
